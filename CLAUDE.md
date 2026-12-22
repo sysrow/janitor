@@ -88,7 +88,7 @@ With `--dry-run` step 4 is skipped and shell-equivalent actions are printed inst
 
 ## Documentation surfaces
 
-There are two man pages. `docs/janitor.1` is hand-written, kept in the repo for reference (CONTRIBUTING points to it) and never packaged; its `.TH` header still says 0.1.0. The man page that ships in packages and tarballs is generated from the clap definitions by `janitor man` (`clap_mangen`) into `target/assets/man/` by `scripts/package.sh` and the release workflow. Help strings in `cli.rs` are therefore user-facing documentation and must stay accurate. Shell completions are generated the same way; `completions.rs::hide_for_completion` only hides aliases and short flags from tab completion, the parser still accepts them.
+There are two man pages. `docs/janitor.1` is hand-written, kept in the repo for reference (CONTRIBUTING points to it) and never packaged. The man page that ships in packages and tarballs is generated from the clap definitions by `janitor man` (`clap_mangen`) into `target/assets/man/` by `scripts/package.sh` and the release workflow. Help strings in `cli.rs` are therefore user-facing documentation and must stay accurate. Shell completions are generated the same way; `completions.rs::hide_for_completion` only hides aliases and short flags from tab completion, the parser still accepts them.
 
 Every CLI change must update `cli.rs` help text, `docs/janitor.1`, the README command table (and the preset table when relevant) and `CHANGELOG.md`.
 
