@@ -6,8 +6,8 @@ rust-version = "1.85"
 description = "Hierarchical Unix filesystem permissions manager with snapshots, ACLs, and audit."
 license = "MIT"
 readme = "README.md"
-repository = "https://github.com/Tristram1337/janitor"
-homepage = "https://github.com/Tristram1337/janitor"
+repository = "https://github.com/sysrow/janitor"
+homepage = "https://github.com/sysrow/janitor"
 keywords = ["permissions", "acl", "chmod", "security", "cli"]
 categories = ["command-line-utilities", "filesystem"]
 
@@ -46,7 +46,7 @@ codegen-units = 1
 # Debian / Ubuntu packaging (cargo-deb).
 # ---------------------------------------------------------------------------
 [package.metadata.deb]
-maintainer = "Tristram1337 <rohovskytomas@seznam.cz>"
+maintainer = "sysrow <rohovskytomas@seznam.cz>"
 section = "admin"
 priority = "optional"
 depends = "libc6 (>= 2.35), acl, passwd"

@@ -13,7 +13,7 @@ Requirements:
 - `acl` package installed for local ACL testing: `sudo apt install acl`.
 
 ```sh
-git clone https://github.com/Tristram1337/janitor
+git clone https://github.com/sysrow/janitor
 cd janitor
 cargo build
 cargo test

@@ -37,13 +37,13 @@ No runtime dependencies beyond a Linux kernel and (for the `acl` subcommand) the
 
 Every tagged release publishes prebuilt Debian, Red Hat, and portable tarball
 artifacts for `amd64` and `arm64`. Replace `VERSION` with the latest version
-from the [releases page](https://github.com/Tristram1337/janitor/releases).
+from the [releases page](https://github.com/sysrow/janitor/releases).
 
 ### Static binary (recommended — runs everywhere)
 
 ```sh
 VERSION=0.1.5
-curl -LO "https://github.com/Tristram1337/janitor/releases/download/v${VERSION}/janitor-${VERSION}-linux-amd64-static.tar.gz"
+curl -LO "https://github.com/sysrow/janitor/releases/download/v${VERSION}/janitor-${VERSION}-linux-amd64-static.tar.gz"
 tar xzf "janitor-${VERSION}-linux-amd64-static.tar.gz"
 sudo install -m 0755 "janitor-${VERSION}-linux-amd64-static/janitor" /usr/local/bin/
 sudo install -m 0644 "janitor-${VERSION}-linux-amd64-static/janitor.1" /usr/local/share/man/man1/
@@ -58,7 +58,7 @@ Linux x86_64 system from RHEL 8 / Ubuntu 22.04 (kernel 4.18) to Fedora 43
 
 ```sh
 VERSION=0.1.5
-curl -LO "https://github.com/Tristram1337/janitor/releases/download/v${VERSION}/janitor_${VERSION}-1_amd64.deb"
+curl -LO "https://github.com/sysrow/janitor/releases/download/v${VERSION}/janitor_${VERSION}-1_amd64.deb"
 sudo apt install "./janitor_${VERSION}-1_amd64.deb"
 ```
 
@@ -73,7 +73,7 @@ and fish. Dependencies (`acl`, `passwd`) are pulled in automatically.
 
 ```sh
 VERSION=0.1.5
-sudo dnf install "https://github.com/Tristram1337/janitor/releases/download/v${VERSION}/janitor-${VERSION}-1.x86_64.rpm"
+sudo dnf install "https://github.com/sysrow/janitor/releases/download/v${VERSION}/janitor-${VERSION}-1.x86_64.rpm"
 ```
 
 Dependencies (`glibc`, `acl`, `shadow-utils`) are resolved automatically.
@@ -88,7 +88,7 @@ For systems where you know glibc >= 2.39 is available (Debian 13+, Ubuntu 24.04+
 
 ```sh
 VERSION=0.1.5
-curl -LO "https://github.com/Tristram1337/janitor/releases/download/v${VERSION}/janitor-${VERSION}-linux-amd64.tar.gz"
+curl -LO "https://github.com/sysrow/janitor/releases/download/v${VERSION}/janitor-${VERSION}-linux-amd64.tar.gz"
 tar xzf "janitor-${VERSION}-linux-amd64.tar.gz"
 sudo install -m 0755 "janitor-${VERSION}-linux-amd64/janitor" /usr/local/bin/
 ```
@@ -533,7 +533,7 @@ Scripts written against coreutils work unchanged; they just gain a backup and a 
 Requirements: Rust 1.85 or newer, a GNU toolchain, `pkg-config`.
 
 ```sh
-git clone https://github.com/Tristram1337/janitor
+git clone https://github.com/sysrow/janitor
 cd janitor
 cargo build --release
 # Binary at target/release/janitor (glibc, ~3.4 MB stripped).
@@ -614,4 +614,4 @@ Bug reports: please include `janitor --version`, kernel version, a minimal repro
 
 ## License
 
-[MIT](LICENSE). Copyright (c) 2026 Tristram1337.
+[MIT](LICENSE). Copyright (c) 2026 sysrow.
