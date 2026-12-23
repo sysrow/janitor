@@ -583,4 +583,4 @@ First public pre-release. API and CLI surface may still change before 1.0.0.
 - `copy-perms -E`: honors the same exclude filter as the other mass operations.
 - Panic hook, SIGINT handler, advisory file lock, `0700` backup directory, world-readable-target warning.
 
-[0.1.0]: https://github.com/Tristram1337/janitor/releases/tag/v0.1.0
+[0.1.0]: https://github.com/sysrow/janitor/releases/tag/v0.1.0
